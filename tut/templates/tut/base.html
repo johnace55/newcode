@@ -1,0 +1,43 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'src/output.css' %}">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <!-- include navbar-->
+
+    {% include "tut/navbar.html" %}
+
+    <!--MAIN START-->
+    <main>
+        <div id='hero' class='min-h-screen bg-gradient-to-b from-purple-50 via-orange-50 to-transparent'>
+            {% block content %}
+            {% endblock content %}
+        </div>
+    </main>
+    <!--MAIN END-->
+
+
+    <!-- include footer-->
+    
+    {% include "tut/footer.html" %}
+
+
+
+    <script>
+        const navDialog = document.getElementById('nav-dialog');
+        function handleMenu(){
+            navDialog.classList.toggle('hidden')
+        }
+    </script>
+
+
+</body>
+</html>

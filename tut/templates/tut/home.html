@@ -1,13 +1,458 @@
+{% extends "tut/base.html" %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="{% static 'tut/css/main.css' %}">
-</head>
-<body>
-    <h1 class="text-3xl font-bold underline">hello</h1>
-</body>
-</html>
+
+{% block content %}
+
+
+    
+        <div id="hero-container" class="max-w-4xl mx-auto px-6 pb-32 flex flex-col">
+            <h1 class="text-center text-6xl font-bold mt-50 mb-15 text-gray-800">
+                Welcome to Job Hunting
+            </h1>
+
+            <!--search bar-->
+
+            <div class="flex flex-col sm:flex-row max-w-2xl mx-auto bg-white rounded-lg shadow-md overflow-hidden">
+                <!-- Search Input -->
+                <input type="text" placeholder="Job Keyword" class="flex-grow px-6 py-3 focus:outline-none border-b sm:border-b-0 sm:border-r border-gray-300" />
+  
+
+                <!-- Location Input -->
+                <input type="text" placeholder="Location" class="w-full sm:w-56 px-6 py-3 border-b sm:border-b-0 sm:border-r border-gray-300 focus:outline-none"/>
+
+                <!-- Search Button -->
+                <button type="submit" class="bg-blue-600 text-white px-6 py-3 hover:bg-blue-700 transition w-full sm:w-auto" >
+                    Search
+                </button>
+            </div>
+
+            
+        </div>
+
+        
+
+        <div id='companies-container'>
+
+            <div id='job-title' class='flex justify-center '>
+                <img src="" alt="">
+                <span class='text-5xl text-gray-800 font-medium'>Latest Jobs</span>
+            </div>
+
+            <div id='jobs-lines-group' class='flex flex-col'>
+
+                <div id="line1" class='flex  gap-4 justify-center flex-wrap -translate-x-48'>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+
+                    
+
+                </div>
+
+                <div id="line2" class='flex gap-4 justify-center flex-wrap -translate-x-36'>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+                    
+
+                </div>
+
+
+                <div id="line3" class='flex md:hidden gap-4 justify-center flex-wrap -translate-x-48'>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+
+                    <div class="max-w-md w-100 mt-10  bg-white border border-gray-200 rounded-lg p-6 transition">
+                        <div class="flex items-start justify-between">
+                            <div>
+                            <h3 class="text-lg font-bold text-gray-800">UI/UX Designer</h3>
+                            <p class="text-sm text-gray-500 mt-1">Spotify • Berlin, Germany</p>
+                            </div>
+                            <button class="text-gray-400 hover:text-red-500">
+                            
+                            </button>
+                        </div>
+
+                        <div class="mt-4 flex gap-2 flex-wrap text-sm">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded">Design</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded">Full-Time</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">€60k - €80k</span>
+                        </div>
+
+                        <div class="mt-6 flex justify-between items-center">
+                            <span class="text-xs text-gray-400">Posted 2 days ago</span>
+                            <a href="#" class="inline-block bg-blue-600 text-white text-sm font-medium px-4 py-2 rounded-md hover:bg-blue-700 transition duration-200">View Detail</a>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+
+        </div>
+
+        <!--
+        <div class='h-[1000px]'></div>
+        -->
+
+
+
+        <div id="user-reviews" class="container mx-auto px-4 mb-20">
+            <h2 class="text-center text-5xl font-semibold mt-[50px] mb-[15px] text-gray-800">
+                User Feedback
+            </h2>
+
+            <!-- Reviews Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+
+                <!-- Review Card with Full Gradient Hover Background -->
+                <div class="rounded-2xl bg-slate-200 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200 transition shadow-lg p-6 h-full">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-blue-200 flex items-center justify-center rounded-full">
+                    <i class="fa-solid fa-user text-gray-700"></i>
+                    </div>
+                    <span class="font-semibold text-gray-800">John Doe</span>
+                </div>
+                <p class="text-gray-700 text-sm leading-relaxed">
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In vitae justo ac velit tempus lacinia."
+                </p>
+                </div>
+
+                <!-- More cards... -->
+
+                <div class="rounded-2xl bg-slate-200 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200 transition shadow-lg p-6 h-full">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-blue-200 flex items-center justify-center rounded-full">
+                    <i class="fa-solid fa-user text-gray-700"></i>
+                    </div>
+                    <span class="font-semibold text-gray-800">John Doe</span>
+                </div>
+                <p class="text-gray-700 text-sm leading-relaxed">
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In vitae justo ac velit tempus lacinia."
+                </p>
+                </div>
+
+
+                <div class="rounded-2xl bg-slate-200 hover:bg-gradient-to-br hover:from-red-200 hover:via-purple-200 hover:to-yellow-200 transition shadow-lg p-6 h-full">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="w-12 h-12 bg-blue-200 flex items-center justify-center rounded-full">
+                    <i class="fa-solid fa-user text-gray-700"></i>
+                    </div>
+                    <span class="font-semibold text-gray-800">John Doe</span>
+                </div>
+                <p class="text-gray-700 text-sm leading-relaxed">
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. In vitae justo ac velit tempus lacinia."
+                </p>
+                </div>
+
+
+            </div>
+        </div>
+
+  
+
+
+
+<script>
+
+
+    const initialTranslateLTR = -48*4;
+    const initialTranslateRTL = 36*4;
+
+    function setupintersectionobserver(element , isLTR , speed){
+        const intersectionCallBack = (enteries) => {
+            const isIntersecting = enteries[0].isIntersecting;
+            if(isIntersecting){
+                document.addEventListener('scroll' , scrollHandler);
+            }else{
+                document.removeEventListener('scroll' , scrollHandler);
+            }
+
+        }
+        const intersectionObserver = new IntersectionObserver(intersectionCallBack);
+
+        intersectionObserver.observe(element);
+
+        function scrollHandler(){
+            const translateX = (window.innerHeight - element.getBoundingClientRect().top) * speed;
+
+            let totalTranslate = 0;
+            if(isLTR){
+                totalTranslate = translateX + initialTranslateLTR;
+            }else{
+                totalTranslate = -(translateX + initialTranslateRTL);
+            }
+
+
+            element.style.transform = `translateX(${totalTranslate}px)`;
+        }
+    }
+
+    const line1 = document.getElementById('line1');
+    const line2 = document.getElementById('line2');
+    const line3 = document.getElementById('line3');
+
+    setupintersectionobserver(line1 , true , 0.15);
+    setupintersectionobserver(line2 , false , 0.15);
+    setupintersectionobserver(line3 , true , 0.15);
+</script>
+
+
+
+
+
+
+
+{% endblock content %}
+
+
+
