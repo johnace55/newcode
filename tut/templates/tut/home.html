@@ -12,19 +12,24 @@
 
             <!--search bar-->
 
+            <form action="{% url 'job_search' %}" method="get">
             <div class="flex flex-col sm:flex-row max-w-2xl mx-auto bg-white rounded-lg shadow-md overflow-hidden">
                 <!-- Search Input -->
-                <input type="text" placeholder="Job Keyword" class="flex-grow px-6 py-3 focus:outline-none border-b sm:border-b-0 sm:border-r border-gray-300" />
+                <input type="text" name="keyword" placeholder="Job Keyword" class="flex-grow px-6 py-3 focus:outline-none border-b sm:border-b-0 sm:border-r border-gray-300" 
+                    />
   
 
                 <!-- Location Input -->
-                <input type="text" placeholder="Location" class="w-full sm:w-56 px-6 py-3 border-b sm:border-b-0 sm:border-r border-gray-300 focus:outline-none"/>
+                <input type="text" name="location" placeholder="Location" class="w-full sm:w-56 px-6 py-3 border-b sm:border-b-0 sm:border-r border-gray-300 focus:outline-none"
+                    />
 
                 <!-- Search Button -->
                 <button type="submit" class="bg-blue-600 text-white px-6 py-3 hover:bg-blue-700 transition w-full sm:w-auto" >
                     Search
                 </button>
+            
             </div>
+            </form>
 
             
         </div>
